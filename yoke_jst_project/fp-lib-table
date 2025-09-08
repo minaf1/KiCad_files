@@ -1,0 +1,4 @@
+(fp_lib_table
+  (version 7)
+  (lib (name "yoke_stuff_lib")(type "KiCad")(uri "${KIPRJMOD}/yoke_stuff.pretty/yoke_stuff_lib.pretty")(options "")(descr ""))
+)
